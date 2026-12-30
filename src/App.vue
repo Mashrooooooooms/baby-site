@@ -45,4 +45,24 @@ html, body {
 .cursive {
   font-family: 'Caveat', cursive;
 }
+
+/* Глобальный сброс горизонтального скролла */
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-wrapper {
+  overflow-x: hidden;
+}
+
+.snap-container {
+  overflow-x: hidden;
+}
+
+.snap-section {
+  overflow-x: hidden;
+}
 </style>

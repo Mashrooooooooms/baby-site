@@ -204,19 +204,19 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   height: 100%;
-  padding-top: 1.5rem;
-  padding-bottom: 1.5rem;
+  padding-top: 0.8rem;
+  padding-bottom: 1rem;
 }
 
-/* ===== Шапка — всё в одну строку ===== */
+/* ===== Шапка ===== */
 .shop-header {
   display: flex;
   flex-direction: row;
   align-items: baseline;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
+  gap: 0.7rem;
+  margin-bottom: 0.8rem;
   opacity: 0;
   transform: translateY(-20px);
   transition: opacity 0.6s ease, transform 0.6s ease;
@@ -225,14 +225,14 @@ onBeforeUnmount(() => {
 
 .shop-badge {
   font-family: 'Lapsus', 'Caveat', cursive;
-  font-size: 1.3rem;
+  font-size: 2.2rem;
   color: #FF9EBB;
   font-weight: 700;
 }
 
 .section-title {
   font-family: 'Nunito', sans-serif;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
   font-weight: 900;
   color: #2D2D3F;
   margin: 0;
@@ -242,7 +242,7 @@ onBeforeUnmount(() => {
 
 .header-sub {
   font-family: 'Caveat', cursive;
-  font-size: 1.2rem;
+  font-size: 2.1rem;
   color: #4A4A6A;
   margin: 0;
   font-weight: 700;
@@ -253,18 +253,20 @@ onBeforeUnmount(() => {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   grid-template-rows: repeat(2, 1fr);
-  gap: 1.5rem;
+  gap: 1rem;
   flex: 1;
   align-items: center;
   justify-items: center;
-  max-height: calc(100vh - 220px);
+  max-height: calc(100vh - 180px);
+  width: 100%;
+  overflow: hidden;
 }
 
 .brush-card {
   position: relative;
   width: 100%;
   max-width: 300px;
-  height: 260px;
+  height: 250px;
   cursor: pointer;
   transform: rotate(var(--card-rotation));
   opacity: 0;
@@ -339,7 +341,7 @@ onBeforeUnmount(() => {
   bottom: 15px;
   right: 15px;
   font-family: 'Nunito', sans-serif;
-  font-size: 3rem;
+  font-size: 4rem;
   font-weight: 900;
   color: var(--card-color);
   opacity: 0.12;
@@ -353,7 +355,7 @@ onBeforeUnmount(() => {
   position: relative;
   z-index: 2;
   height: 100%;
-  padding: 2rem 1.5rem 1.5rem;
+  padding: 1.5rem 1.5rem 1.2rem;
   display: flex;
   flex-direction: column;
   color: #2D2D3F;
@@ -361,9 +363,9 @@ onBeforeUnmount(() => {
 }
 
 .card-icon {
-  width: 48px;
-  height: 48px;
-  margin-bottom: 0.8rem;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 0.5rem;
   transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
   flex-shrink: 0;
 }
@@ -371,18 +373,18 @@ onBeforeUnmount(() => {
 
 .card-content h3 {
   font-family: 'Nunito', sans-serif;
-  font-size: 1.4rem;
+  font-size: 2.3rem;
   font-weight: 800;
   color: #2D2D3F;
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.3rem;
   line-height: 1.2;
 }
 
 .card-content p {
-  font-size: 0.85rem;
+  font-size: 2rem;
   color: #4A4A6A;
   line-height: 1.4;
-  margin: 0 0 1rem;
+  margin: 0 0 0.5rem;
   flex: 1;
   font-weight: 600;
 }
@@ -406,34 +408,34 @@ onBeforeUnmount(() => {
   .cards-grid {
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 1.2rem;
+    gap: 1rem;
   }
-  .brush-card { max-width: 260px; height: 220px; }
-  .card-content h3 { font-size: 1.2rem; }
-  .card-content p { font-size: 0.8rem; }
-  .card-icon { width: 40px; height: 40px; }
+  .brush-card { max-width: 260px; height: 210px; }
+  .card-content h3 { font-size: 1.15rem; margin-bottom: 0.25rem; }
+  .card-content p { font-size: 0.8rem; margin-bottom: 0.4rem; }
+  .card-icon { width: 38px; height: 38px; margin-bottom: 0.4rem; }
   .stamp { font-size: 2.5rem; }
 }
 
 /* ===== Мобилка портрет ===== */
 @media (max-width: 767px) and (orientation: portrait) {
-  .shop-content { padding: 1rem 1.25rem; }
+  .shop-content { padding: 0.6rem 1.25rem 0.8rem; }
 
-  .shop-header { margin-bottom: 1rem; gap: 0.7rem; }
-  .shop-badge { font-size: 1rem; }
-  .section-title { font-size: clamp(1.8rem, 7vw, 2.5rem); }
-  .header-sub { font-size: 0.95rem; }
+  .shop-header { margin-bottom: 0.6rem; gap: 0.5rem; }
+  .shop-badge { font-size: 1.05rem; }
+  .section-title { font-size: clamp(1.8rem, 7vw, 2.4rem); }
+  .header-sub { font-size: 1rem; }
 
   .cards-grid {
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: repeat(3, 1fr);
-    gap: 0.7rem;
-    max-height: calc(100vh - 140px);
+    gap: 0.6rem;
+    max-height: calc(100vh - 130px);
   }
 
   .brush-card {
     max-width: 100%;
-    height: 185px;
+    height: 180px;
     transform: rotate(0deg);
   }
   .brush-card:hover { transform: rotate(0deg) scale(1.02); }
@@ -441,22 +443,22 @@ onBeforeUnmount(() => {
 
   .rough-border { display: none; }
 
-  .card-content { padding: 1rem 0.9rem 0.7rem; }
+  .card-content { padding: 0.9rem 0.9rem 0.7rem; }
   .card-icon { width: 28px; height: 28px; margin-bottom: 0.4rem; }
-  .card-content h3 { font-size: 0.95rem; margin-bottom: 0.3rem; line-height: 1.15; }
+  .card-content h3 { font-size: 1.05rem; margin-bottom: 0.25rem; line-height: 1.2; }
   .card-content p {
-    font-size: 0.72rem;
-    line-height: 1.3;
-    margin-bottom: 0.5rem;
+    font-size: 0.82rem;
+    line-height: 1.35;
+    margin-bottom: 0.4rem;
     flex: 0 1 auto;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-  .card-link { font-size: 0.72rem; }
+  .card-link { font-size: 0.82rem; }
 
-  .tape { top: -7px; width: 40px; height: 16px; }
+  .tape { top: -7px; width: 40px; height: 15px; }
   .brush-card:hover .tape { width: 46px; }
   .deco-icon { top: 8px; right: 8px; width: 18px; height: 18px; }
   .stamp { bottom: 7px; right: 8px; font-size: 1.9rem; }
@@ -465,22 +467,22 @@ onBeforeUnmount(() => {
 /* ===== Мобилка landscape ===== */
 @media (max-height: 500px) and (orientation: landscape) {
   .shop-content {
-    padding-top: 0.5rem;
-    padding-bottom: 0.5rem;
-    transform: scale(0.85);
+    padding-top: 0.4rem;
+    padding-bottom: 0.4rem;
+    transform: scale(0.88);
     transform-origin: center center;
   }
 
-  .shop-header { margin-bottom: 0.6rem; gap: 0.8rem; flex-shrink: 0; }
-  .shop-badge { font-size: 0.95rem; }
+  .shop-header { margin-bottom: 0.4rem; gap: 0.6rem; flex-shrink: 0; }
+  .shop-badge { font-size: 1rem; }
   .section-title { font-size: clamp(1.4rem, 3.5vw, 2rem); }
-  .header-sub { font-size: 0.9rem; }
+  .header-sub { font-size: 0.95rem; }
 
   .cards-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
-    gap: 0.8rem;
+    gap: 0.7rem;
     max-height: none;
     flex: 1;
     align-items: center;
@@ -490,7 +492,7 @@ onBeforeUnmount(() => {
 
   .brush-card {
     max-width: 220px;
-    height: 150px;
+    height: 160px;
     transform: rotate(0deg);
   }
   .brush-card:hover { transform: rotate(0deg) scale(1.02); }
@@ -498,23 +500,23 @@ onBeforeUnmount(() => {
 
   .rough-border { display: none; }
 
-  .card-content { padding: 0.9rem 0.9rem 0.6rem; }
-  .card-icon { width: 26px; height: 26px; margin-bottom: 0.3rem; }
-  .card-content h3 { font-size: 0.9rem; margin-bottom: 0.25rem; }
+  .card-content { padding: 0.9rem 0.9rem 0.7rem; }
+  .card-icon { width: 28px; height: 28px; margin-bottom: 0.35rem; }
+  .card-content h3 { font-size: 0.95rem; margin-bottom: 0.25rem; }
   .card-content p {
-    font-size: 0.7rem;
-    line-height: 1.25;
-    margin-bottom: 0.4rem;
+    font-size: 0.78rem;
+    line-height: 1.3;
+    margin-bottom: 0.35rem;
     flex: 0 1 auto;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
-  .card-link { font-size: 0.7rem; }
+  .card-link { font-size: 0.78rem; }
 
-  .tape { top: -7px; width: 40px; height: 16px; }
-  .deco-icon { top: 8px; right: 8px; width: 18px; height: 18px; }
-  .stamp { bottom: 6px; right: 8px; font-size: 1.8rem; }
+  .tape { top: -7px; width: 38px; height: 15px; }
+  .deco-icon { top: 7px; right: 7px; width: 17px; height: 17px; }
+  .stamp { bottom: 6px; right: 7px; font-size: 1.8rem; }
 }
 </style>

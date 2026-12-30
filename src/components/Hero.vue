@@ -213,12 +213,14 @@ h1 .accent::after {
 /* ===== Заметки ===== */
 .scribbles {
   position: fixed;
-  top: 0; left: 0;
-  width: 100vw; height: 100vh;
+  top: 0;
+  left: 0;
+  width: 100%;  /* было 100vw */
+  height: 100vh;
   pointer-events: none;
   z-index: 10;
+  overflow: hidden;  /* добавлено */
 }
-
 .scribble {
   position: absolute;
   font-family: 'Lapsus', 'Caveat', cursive;
